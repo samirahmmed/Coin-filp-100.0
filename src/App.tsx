@@ -1,8 +1,8 @@
 
 import React, { useState, useCallback } from 'react';
 import { CoinSide } from './types';
-import Coin from './components/Coin';
-import Scoreboard from './components/Scoreboard';
+import Coin from './Coin';
+import Scoreboard from './Scoreboard';
 
 const App: React.FC = () => {
   const [result, setResult] = useState<CoinSide | null>(null);

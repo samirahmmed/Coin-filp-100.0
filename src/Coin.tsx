@@ -1,6 +1,6 @@
 
 import React from 'react';
-import { CoinSide } from '../types';
+import { CoinSide } from './types';
 
 interface CoinProps {
   isFlipping: boolean;
