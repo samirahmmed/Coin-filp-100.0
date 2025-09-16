@@ -1,0 +1,5 @@
+{
+  "name": "Copy of React Coin Flip",
+  "description": "A visually appealing and interactive coin flip application built with React and Tailwind CSS. Click the button to flip the coin and see the result, with a running tally of heads and tails.",
+  "requestFramePermissions": []
+}
